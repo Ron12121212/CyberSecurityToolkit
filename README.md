@@ -200,35 +200,8 @@ The implementation uses Python threading and socket programming to illustrate co
 
 ### Programming Language
 
-* Python 3
+* Python 
 
-### Graphical User Interface
-
-* Tkinter
-* ttk
-* ScrolledText
-
-### External Libraries
-
-| Library | Purpose |
-| :--- | :--- |
-| Faker | Synthetic data generation |
-| Requests | HTTP communication |
-| Cryptography | Authenticated symmetric encryption |
-
-### Python Standard Libraries
-
-| Library | Purpose |
-| :--- | :--- |
-| tkinter | Graphical user interface |
-| hashlib | Cryptographic hashing |
-| threading | Concurrent execution |
-| socket | Network communication |
-| re | Regular expressions and input validation |
-
-## System Architecture
-
-The application is organized around a central graphical interface that manages seven independent functional modules.
 
 ### Graphical User Interface
 
@@ -280,86 +253,8 @@ The console supports:
 6. Execute the selected functionality.
 7. Display the results in the integrated console.
 
-## Installation
-
-### Prerequisites
-
-Ensure that the following components are installed on your system.
-
-* Python 3
-* pip
-* Tkinter
-* Git
-
-Python 3.12 and Windows are suggested as a starting environment.
-
-### Step 1. Clone the Repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/CyberSecurityToolkit.git
-```
-
-Navigate to the project directory.
-
-```bash
-cd CyberSecurityToolkit
-```
-
-### Step 2. Create a Virtual Environment
-
-```bash
-python -m venv .venv
-```
-
-### Step 3. Activate the Virtual Environment
-
-#### Windows PowerShell
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-#### Linux and macOS
-
-```bash
-source .venv/bin/activate
-```
-
-### Step 4. Install Dependencies
-
-Install the required external libraries.
-
-```bash
-python -m pip install requests Faker cryptography
-```
-
-Alternatively, if a `requirements.txt` file is available, install the dependencies using:
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-### Step 5. Verify Tkinter Installation
-
-```bash
-python -m tkinter
-```
-
-A small demonstration window should appear if Tkinter is installed correctly.
-
-### Step 6. Run the Application
-
-```bash
-python main.py
-```
-
-The main application window should open and display the seven available modules.
 
 ## Usage
-
-After launching the application, users can navigate between the available modules using the graphical navigation tabs.
-
-Each module provides an explanation of its purpose, relevant input fields, execution controls, and output through the shared console.
 
 ### Example 1. Synthetic Data Generation
 
@@ -413,20 +308,6 @@ Each execution generates a new encryption key and encrypted output.
 
 This demonstrates the difference between deterministic hashing and randomized authenticated encryption.
 
-## User Interface
-
-The application provides a unified graphical environment featuring:
-
-* Dark themed interface
-* Green terminal inspired color scheme
-* Tab based navigation
-* Integrated educational explanations
-* Configurable input fields
-* Centralized output console
-* Automatic console scrolling
-* Clipboard support
-* Execution feedback
-* Error reporting
 
 ## Input Validation and Error Handling
 
@@ -444,87 +325,6 @@ These include:
 
 Validation coverage varies between modules.
 
-## Technical Limitations
-
-The current implementation was developed primarily as an academic project and contains several limitations.
-
-* The application currently uses a single Python source file.
-* Some computationally intensive operations may temporarily affect interface responsiveness.
-* The graphical interface uses a maximized window configuration that may require adjustments on certain operating systems.
-* Encryption keys are displayed directly in the console for demonstration purposes.
-* The encryption interface currently supports encryption without a corresponding graphical decryption function.
-* Network connection failures are not reported individually.
-* The networking module does not currently provide a dedicated cancellation mechanism.
-* Automated unit testing has not yet been implemented.
-* The application has not been validated for production environments.
-
-## Future Improvements
-
-Potential improvements and future development directions include:
-
-* Refactoring the application into independent Python modules.
-* Introducing a structured object oriented architecture.
-* Implementing automated unit and integration tests.
-* Adding a dedicated encryption and decryption interface.
-* Improving graphical interface responsiveness.
-* Implementing structured logging and report generation.
-* Introducing additional input validation mechanisms.
-* Adding execution progress indicators.
-* Restricting network demonstrations to isolated local environments.
-* Implementing resource limits and cancellation controls.
-* Improving cross platform compatibility.
-* Developing additional defensive cybersecurity demonstrations.
-* Adding application screenshots and demonstration videos.
-* Creating executable distributions.
-
-## Skills Demonstrated
-
-This project demonstrates practical knowledge in the following areas.
-
-### Cybersecurity
-
-* Information Security
-* Cryptography
-* Data Integrity
-* Symmetric Encryption
-* Network Security
-* Data Privacy
-* Security Awareness
-
-### Software Development
-
-* Python Programming
-* Object Oriented Programming
-* GUI Development
-* Event Driven Programming
-* Multithreading
-* Socket Programming
-* Exception Handling
-* Input Validation
-* Third Party Library Integration
-
-### Computer Science and Mathematics
-
-* Data Structures
-* Recursive Programming
-* Discrete Mathematics
-* Modular Arithmetic
-* Set Theory
-* Computational Complexity
-* String Processing
-
-## Educational Purpose
-
-This project was developed as part of an academic cybersecurity assignment to demonstrate the practical application of theoretical concepts studied throughout the course.
-
-The application is intended for:
-
-* Academic learning
-* Cybersecurity education
-* Controlled laboratory demonstrations
-* Personal research
-* Software development practice
-* Defensive security awareness
 
 ## Ethical and Responsible Use
 
@@ -532,9 +332,9 @@ This software is intended exclusively for educational and authorized research pu
 
 Users are responsible for ensuring that their activities comply with applicable laws, regulations, and authorization requirements.
 
-All network related experiments must be conducted within controlled environments owned by the user or explicitly authorized for testing.
+All network-related experiments must be conducted within controlled environments owned by the user or explicitly authorized for testing.
 
-The application should not be used to disrupt services, access unauthorized resources, compromise information, or interfere with third party infrastructure.
+Do not use the application to disrupt services, access unauthorized resources, compromise information, or interfere with third-party infrastructure.
 
 Use synthetic information when working with the application and avoid entering sensitive personal data, passwords, or confidential information.
 
@@ -542,15 +342,6 @@ Use synthetic information when working with the application and avoid entering s
 
 ### Ron Haba
 
-Computer Engineering Graduate  
-Ruppin Academic Center
-
 ### Matan Sides
 
-Ruppin Academic Center
-
-## Academic Context
-
-This project was developed as part of an academic cybersecurity course during undergraduate studies in Computer Engineering at Ruppin Academic Center.
-
-The project integrates theoretical knowledge with practical software implementation across multiple cybersecurity and computer science disciplines.
+ity and computer science disciplines.
