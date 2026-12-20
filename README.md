@@ -343,5 +343,3 @@ Use synthetic information when working with the application and avoid entering s
 ### Ron Haba
 
 ### Matan Sides
-
-ity and computer science disciplines.
